@@ -319,10 +319,23 @@ code {
   .calc-inputs { padding: 28px 20px; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .nav-links { display: none; }
-  .about { grid-template-columns: 1fr; justify-items: center; text-align: center; padding: 32px 22px; }
-  .about-body { justify-items: center; }
-  .about-links { justify-content: center; }
-  .about-photo { width: 180px; height: 240px; }
+  /* الصورة تبقى بجانب النص في الشاشات المتوسطة */
+  .about { gap: 24px; padding: 30px 24px; align-items: start; }
+  .about-photo { width: 160px; height: 214px; }
+}
+@media (max-width: 600px) {
+  /* في الجوال: الصورة صغيرة بجانب العنوان، والنص يلتف حولها */
+  .about { display: block; padding: 24px 18px; }
+  .about::after { content: ""; display: block; clear: both; }
+  .about-photo {
+    float: right; width: 104px; height: 139px;
+    margin: 4px 0 10px 16px; border-radius: 14px;
+    box-shadow: 0 0 0 4px var(--tint), 0 10px 24px rgba(42, 51, 80, .2);
+  }
+  .about-body { display: block; }
+  .about-body > * + * { margin-top: 10px; }
+  .about-body .work-tag { display: inline-block; }
+  .about-links { clear: both; padding-top: 6px; }
 }
 @media (max-width: 480px) {
   .section { padding: 60px 0; }
