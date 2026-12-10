@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ali Algmaty | علي القماطي · Full-Stack PHP Developer</title>
+  <meta name="description" content="علي القماطي، مطوّر أنظمة أعمال منذ 2009: PHP وYii2 وDelphi وOracle. أنظمة قضائية ومصرفية وموارد بشرية ونقاط بيع. Ali Algmaty, Full-Stack PHP (Yii2) developer, Tripoli, Libya.">
+  <link rel="icon" type="image/jpeg" href="images/ali-algmaty.jpg">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://algmatyali.github.io/">
+  <meta property="og:title" content="Ali Algmaty | علي القماطي · Full-Stack PHP Developer">
+  <meta property="og:description" content="17+ years building business systems for courts, banks and retail in Libya. PHP 8, Yii2, MySQL, Delphi, Oracle PL/SQL.">
+  <meta property="og:image" content="https://algmatyali.github.io/images/ali-algmaty.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* اللغة: ?lang=en أو ?lang=ar في الرابط، ثم آخر اختيار للزائر، ثم لغة المتصفح */
+    (function () {
+      var q = new URLSearchParams(location.search).get('lang');
+      var saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+      var nav = (navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en';
+      var lang = (q === 'ar' || q === 'en') ? q : (saved || nav);
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ========== الشريط العلوي ========== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span data-l="ar">علي القماطي</span><span data-l="en">Ali Algmaty</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#experience"><span data-l="ar">الخبرات</span><span data-l="en">Experience</span></a>
+        <a href="#projects"><span data-l="ar">المشاريع</span><span data-l="en">Projects</span></a>
+        <a href="#skills"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></a>
+        <a href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a>
+      </nav>
+      <button type="button" class="lang-btn" id="lang-btn" aria-label="Switch language">
+        <span data-l="ar" lang="en">English</span><span data-l="en" lang="ar">العربية</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== التعريف ========== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">
+            <span data-l="ar">متاح لفرص العمل والمشاريع الحرّة</span>
+            <span data-l="en">Open to new roles &amp; freelance projects</span>
+          </span>
+          <h1>
+            <span data-l="ar">علي القماطي</span>
+            <span data-l="en">Ali Algmaty</span>
+          </h1>
+          <p class="role">
+            <span data-l="ar">مطوّر أنظمة أعمال · <bdi>Full-Stack PHP (Yii2)</bdi> · <bdi>Delphi &amp; Oracle</bdi></span>
+            <span data-l="en">Full-Stack PHP Developer (Yii2) · Business Systems &amp; ERP · Delphi &amp; Oracle</span>
+          </p>
+          <p class="lead">
+            <span data-l="ar">أبني أنظمة تعمل عليها المؤسسات كل يوم. منذ 2009 أصمّم وأطوّر وأدعم أنظمة لجهات قضائية ومصارف وشركات تجارية في ليبيا، وأطوّر اليوم الأنظمة الداخلية للمحكمة العليا.</span>
+            <span data-l="en">I build business systems that real organizations run on every day. Since 2009 I have designed, developed and supported software for courts, banks and commercial companies in Libya, and today I develop the internal systems of the Supreme Court of Libya.</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">
+              <span data-l="ar">تواصل معي</span><span data-l="en">Get in touch</span>
+            </a>
+            <a class="btn btn-ghost" data-l="ar" href="cv/Ali-Algmaty-CV-AR.pdf" target="_blank" rel="noopener">تحميل السيرة الذاتية (PDF)</a>
+            <a class="btn btn-ghost" data-l="en" href="cv/Ali-Algmaty-CV-EN.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+          </div>
+          <div class="hero-links">
+            <a href="https://www.linkedin.com/in/ali-algmaty/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/AlgmatyAli" target="_blank" rel="noopener">GitHub</a>
+            <span><span data-l="ar">طرابلس، ليبيا</span><span data-l="en">Tripoli, Libya</span></span>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/ali-algmaty.jpg" alt="Ali Algmaty | علي القماطي" width="450" height="600">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== أرقام ========== -->
+    <section class="stats" aria-label="Highlights">
+      <div class="container stats-grid">
+        <div class="stat"><b>+17</b><span data-l="ar">سنة في تطوير الأنظمة</span><span data-l="en">years building software</span></div>
+        <div class="stat"><b>+15</b><span data-l="ar">منظومة تعمل في الإنتاج</span><span data-l="en">production systems delivered</span></div>
+        <div class="stat"><b>10</b><span data-l="ar">سنوات على منظومة مصرفية</span><span data-l="en">years on a core banking system</span></div>
+        <div class="stat"><b>3</b><span data-l="ar">قطاعات: قضاء، مصارف، تجارة</span><span data-l="en">sectors: judicial, banking, retail</span></div>
+      </div>
+    </section>
+
+    <!-- ========== الخبرات ========== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-l="ar">الخبرات العملية</span><span data-l="en">Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+          <article class="job">
+            <div class="job-head">
+              <h3><span data-l="ar">مطوّر برمجيات · المحكمة العليا الليبية</span><span data-l="en">Software Developer · Supreme Court of Libya</span></h3>
+              <span class="job-date"><span data-l="ar">يوليو 2024 – الآن</span><span data-l="en">Jul 2024 – Present</span></span>
+            </div>
+            <ul data-l="ar">
+              <li>تصميم وتطوير الأنظمة الداخلية للمحكمة بـ <bdi>PHP / Yii2</bdi> و<bdi>MySQL</bdi>: من جمع المتطلبات مع الإدارات حتى التشغيل والتدريب والدعم.</li>
+              <li><b>منظومة متابعة الطعون:</b> قيد الطعون، والجلسات، والمحامين، والتصنيفات، مع سجل تدقيق أمني.</li>
+              <li><b>منظومة شؤون الموظفين:</b> الملفات والدرجات، والورديات، والإجازات والأذونات، مع تقارير الحضور والغياب اليومية.</li>
+              <li><b>منظومة المرتبات</b>، و<b>أرشفة البريد والقرارات</b> بالباركود والماسح الضوئي، و<b>منظومة الرعاية الصحية</b>، و<b>منظومة المكتب الفني</b>.</li>
+            </ul>
+            <ul data-l="en">
+              <li>Design and develop the court's internal web systems in PHP/Yii2 and MySQL, from requirements with departments to deployment, training and support.</li>
+              <li><b>Appeals Tracking System:</b> appeal registration, sessions, lawyers and classifications, with security audit logs.</li>
+              <li><b>HR System:</b> employee records, grades, shifts, leaves and permits, with daily attendance and absence reports.</li>
+              <li><b>Payroll</b>, <b>Mail &amp; Decisions Archiving</b> with barcodes and document scanning, <b>Medical Care Claims</b> and the <b>Technical Office System</b>.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job-head">
+              <h3><span data-l="ar">مبرمج ودعم فني · نسر العالمية لتقنية المعلومات</span><span data-l="en">Programmer &amp; IT Support · Nsr International for IT</span></h3>
+              <span class="job-date"><span data-l="ar">أكتوبر 2009 – يونيو 2024</span><span data-l="en">Oct 2009 – Jun 2024</span></span>
+            </div>
+            <ul data-l="ar">
+              <li><b>منظومة مصرفية أساسية (Core Banking)</b> بـ <bdi>Delphi</bdi> و<bdi>Oracle PL/SQL</bdi>: تطويرها من 2014 إلى 2024 لتلبية احتياجات مصرف التضامن، ودعمها في المصرف التجاري الوطني.</li>
+              <li>دعم فروع المصرف ميدانياً: استقبال البلاغات، وزيارة الفروع، وحل مشاكل المنظومة والشبكة والطابعات والخوادم.</li>
+              <li><b>منظومة أرشفة السجل العقاري</b> بـ <bdi>Yii2</bdi>، ومنظومة إدارة الضرائب، ومنظومة شؤون موظفين لشركات عميلة.</li>
+              <li>تدريب المستخدمين والموظفين الجدد، والمشاركة في التوظيف.</li>
+            </ul>
+            <ul data-l="en">
+              <li><b>Core Banking System</b> (Delphi / Oracle PL/SQL): took it over from an earlier team and extended it from 2014 to 2024 for Al-Tadamun Bank; also supported it at the National Commercial Bank.</li>
+              <li>On-call branch support: fault reports, on-site visits, and application, network, printer and server issues.</li>
+              <li>Built the <b>Real Estate Registration Archive</b> (Yii2); developed a Tax Management System and an HR system for client companies.</li>
+              <li>Trained end users and new staff, and took part in recruiting.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job-head">
+              <h3><span data-l="ar">فني حاسوب · شركة الشروق</span><span data-l="en">Computer Technician · Ashorooq Company</span></h3>
+              <span class="job-date">2011 – 2012</span>
+            </div>
+            <ul data-l="ar"><li>تجميع وصيانة الحواسيب، وتثبيت أنظمة التشغيل والبرامج.</li></ul>
+            <ul data-l="en"><li>Assembled, repaired and maintained desktop computers; installed operating systems and software.</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== المشاريع ========== -->
+    <section class="section section-soft" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-l="ar">مشاريعي الخاصة</span><span data-l="en">Own Products &amp; Freelance</span></h2>
+          <p><span data-l="ar">منظومات بنيتها وأدعمها بنفسي.</span><span data-l="en">Systems I build and support myself.</span></p>
+        </div>
+
+        <!-- المنتج الرئيسي -->
+        <article class="featured">
+          <div class="featured-shot">
+            <img src="images/jupiter-dashboard.png" alt="Jupiter POS / ERP dashboard" width="1883" height="951" loading="lazy">
+          </div>
+          <div class="featured-body">
+            <div class="featured-brand">
+              <img src="images/rosetech-logo.png" alt="" width="54" height="46">
+              <span>Rose Tech</span>
+            </div>
+            <h3>Jupiter POS / ERP</h3>
+            <p data-l="ar">منظومة مبيعات ومشتريات ومخازن متعددة الفروع، مع لوحة تحصيل تتابع الديون تلقائياً، ورسائل واتساب للزبائن، وأكثر من 40 تقريراً. تعمل لدى عدة محلات وشركات.</p>
+            <p data-l="en">Multi-branch sales, purchases and inventory, with a collections board that tracks debts automatically, WhatsApp messages to customers and 40+ reports. Running at several retail businesses.</p>
+            <p class="tech" dir="ltr">PHP 8 · Yii2 · MySQL · Bootstrap 5 · WhatsApp</p>
+            <div class="featured-links">
+              <a class="btn btn-primary" href="https://algmatyali.github.io/rosetech/" target="_blank" rel="noopener"><span data-l="ar">صفحة المنتج</span><span data-l="en">Product page</span></a>
+              <a class="btn btn-ghost" href="https://github.com/AlgmatyAli/jupiter-pos-showcase" target="_blank" rel="noopener"><span data-l="ar">الصور والميزات على GitHub</span><span data-l="en">Screenshots on GitHub</span></a>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects">
+          <article class="project">
+            <h3><span data-l="ar">منظومة المنارة القضائية</span><span data-l="en">Al-Manara Judicial Platform</span></h3>
+            <p data-l="ar">قاعدة معرفة قانونية للبحث في التشريعات بإصداراتها وحالتها، والمبادئ والأحكام القضائية، مع بوابة بحث عامة.</p>
+            <p data-l="en">Searchable legal knowledge base of legislation (with versions and status), judicial principles and judgments, with a public search portal.</p>
+            <p class="tech" dir="ltr">Yii2 · MySQL</p>
+            <a class="project-link" href="https://www.el-manara.ly/" target="_blank" rel="noopener"><span data-l="ar">زيارة المنصة ←</span><span data-l="en">Visit platform →</span></a>
+          </article>
+          <article class="project">
+            <h3><span data-l="ar">منظومة نقاط البيع المكتبية</span><span data-l="en">POS Desktop System</span></h3>
+            <p data-l="ar">مبيعات بطباعة الباركود، ومشتريات ومخازن، وخزينة وديون الزبائن، وتعدد العملات، وإقفال يومي وتقارير مفصّلة.</p>
+            <p data-l="en">Sales with barcode printing, purchases and warehouses, treasury and customer debts, multi-currency, end-of-day closing and detailed reports.</p>
+            <p class="tech" dir="ltr">Delphi · Oracle</p>
+          </article>
+          <article class="project">
+            <h3><span data-l="ar">منظومات مخصصة ومواقع شركات</span><span data-l="en">Custom Systems &amp; Websites</span></h3>
+            <p data-l="ar">منظومات مبيعات وإنتاج لمصانع ومحلات، ومنظومة للمقاهي، ومواقع شركات بالعربية والإنجليزية.</p>
+            <p data-l="en">Sales and production systems for factories and shops, a café POS, and bilingual company websites.</p>
+            <p class="tech" dir="ltr">Yii2 · MySQL · HTML5 · Bootstrap</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== المهارات ========== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-l="ar">المهارات التقنية</span><span data-l="en">Technical Skills</span></h2>
+        </div>
+        <div class="skills" dir="ltr">
+          <div class="skill-group">
+            <h3><span data-l="ar">الخادم</span><span data-l="en">Backend</span></h3>
+            <div class="chips"><span>PHP 8</span><span>Yii2</span><span>RBAC</span><span>REST APIs</span><span>Delphi</span><span>Oracle PL/SQL</span></div>
+          </div>
+          <div class="skill-group">
+            <h3><span data-l="ar">الواجهات</span><span data-l="en">Frontend</span></h3>
+            <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>jQuery</span><span>Bootstrap</span><span>AdminLTE</span><span>RTL</span></div>
+          </div>
+          <div class="skill-group">
+            <h3><span data-l="ar">قواعد البيانات</span><span data-l="en">Databases</span></h3>
+            <div class="chips"><span>MySQL</span><span>MariaDB</span><span>Oracle</span><span>Schema design</span><span>Backups</span></div>
+          </div>
+          <div class="skill-group">
+            <h3><span data-l="ar">التكاملات والأدوات</span><span data-l="en">Integrations &amp; Tools</span></h3>
+            <div class="chips"><span>WhatsApp</span><span>Barcodes</span><span>Scanners</span><span>PDF.js</span><span>Git</span><span>Composer</span><span>Docker</span></div>
+          </div>
+          <div class="skill-group">
+            <h3><span data-l="ar">البنية التحتية</span><span data-l="en">IT &amp; Infrastructure</span></h3>
+            <div class="chips"><span>Windows Server</span><span>LAN / WLAN</span><span>Hardware</span><span>Remote support</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== التعليم واللغات ========== -->
+    <section class="section section-soft" id="education">
+      <div class="container edu-grid">
+        <article class="edu">
+          <h3><span data-l="ar">التعليم</span><span data-l="en">Education</span></h3>
+          <p><b><span data-l="ar">دبلوم عالي · كلية التقنية الإلكترونية</span><span data-l="en">Higher Diploma · College of Electronic Technology</span></b></p>
+          <p class="muted"><span data-l="ar">طرابلس · 2003 – 2007 · المعهد العالي للمهن الإلكترونية سابقاً</span><span data-l="en">Tripoli · 2003 – 2007 · formerly the Higher Institute of Electronic Professions</span></p>
+        </article>
+        <article class="edu">
+          <h3><span data-l="ar">التدريب</span><span data-l="en">Training</span></h3>
+          <p><span data-l="ar">مدرّب دورات <bdi>IC3</bdi> للثقافة الرقمية و<bdi>Microsoft Excel</bdi>.</span><span data-l="en">Instructor for IC3 Digital Literacy and Microsoft Excel courses.</span></p>
+        </article>
+        <article class="edu">
+          <h3><span data-l="ar">اللغات</span><span data-l="en">Languages</span></h3>
+          <p><span data-l="ar">العربية: اللغة الأم · الإنجليزية: جيد (قراءة وكتابة تقنية)</span><span data-l="en">Arabic: native · English: good (technical reading and writing)</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== التواصل ========== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2><span data-l="ar">تواصل معي</span><span data-l="en">Get in Touch</span></h2>
+          <p><span data-l="ar">لفرص العمل، أو مشروع جديد، أو تطوير منظومة قائمة.</span><span data-l="en">For job opportunities, a new project, or extending an existing system.</span></p>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-card" href="https://wa.me/218925908515" target="_blank" rel="noopener">
+            <span class="c-label"><span data-l="ar">واتساب</span><span data-l="en">WhatsApp</span></span>
+            <span class="c-value" dir="ltr">+218 92 590 8515</span>
+          </a>
+          <a class="contact-card" href="mailto:algmatyali@gmail.com">
+            <span class="c-label"><span data-l="ar">البريد الإلكتروني</span><span data-l="en">Email</span></span>
+            <span class="c-value" dir="ltr">algmatyali@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/ali-algmaty/" target="_blank" rel="noopener">
+            <span class="c-label">LinkedIn</span>
+            <span class="c-value" dir="ltr">in/ali-algmaty</span>
+          </a>
+          <a class="contact-card" href="https://github.com/AlgmatyAli" target="_blank" rel="noopener">
+            <span class="c-label">GitHub</span>
+            <span class="c-value" dir="ltr">AlgmatyAli</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> <span data-l="ar">علي القماطي</span><span data-l="en">Ali Algmaty</span></span>
+      <a href="https://algmatyali.github.io/rosetech/" target="_blank" rel="noopener">Rose Tech · Jupiter POS</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('lang-btn').addEventListener('click', function () {
+      var lang = document.documentElement.lang === 'ar' ? 'en' : 'ar';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    });
+  </script>
+</body>
+</html>
