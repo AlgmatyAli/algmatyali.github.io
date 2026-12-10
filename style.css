@@ -212,8 +212,27 @@ h1, h2, h3, p { margin: 0; }
 }
 .work h3 { font-size: 1.2rem; font-weight: 800; color: var(--deep); margin-top: 4px; }
 .work p { color: var(--muted); }
+.work p.work-tech { font-size: .85rem; font-weight: 700; color: var(--navy); letter-spacing: .3px; }
 .work-link { margin-top: auto; padding-top: 10px; font-weight: 800; color: var(--primary-dark); }
 .work-link:hover { text-decoration: underline; }
+
+/* ---------- About ---------- */
+.about {
+  display: grid; grid-template-columns: auto 1fr; gap: 36px; align-items: center;
+  max-width: 900px; margin: 0 auto;
+  background: #fff; border: 1px solid var(--border); border-radius: 24px; padding: 40px 36px;
+  box-shadow: var(--shadow);
+}
+.about-photo {
+  width: 210px; height: 280px; object-fit: cover; object-position: 50% 0;
+  border-radius: 20px; background: #4a4a4f;
+  box-shadow: 0 0 0 6px var(--tint), 0 18px 40px rgba(42, 51, 80, .25);
+}
+.about-body { display: grid; gap: 10px; justify-items: start; }
+.about-body h2 { font-size: clamp(1.4rem, 2.8vw, 1.9rem); font-weight: 800; color: var(--deep); }
+.about-body p { color: var(--muted); }
+.about-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.about-links .btn { min-height: 44px; padding: 8px 24px; }
 
 /* ---------- Clients ---------- */
 .clients { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -300,6 +319,10 @@ code {
   .calc-inputs { padding: 28px 20px; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .nav-links { display: none; }
+  .about { grid-template-columns: 1fr; justify-items: center; text-align: center; padding: 32px 22px; }
+  .about-body { justify-items: center; }
+  .about-links { justify-content: center; }
+  .about-photo { width: 180px; height: 240px; }
 }
 @media (max-width: 480px) {
   .section { padding: 60px 0; }
